@@ -1,0 +1,21 @@
+{
+  "period": "2026-10",
+  "department": "OPS",
+  "mode": "questions",
+  "source": "data/budget.csv",
+  "training_data": true,
+  "items": [
+    {
+      "id": "B-02",
+      "category": "Расходные материалы",
+      "owner": "Руководитель закупок",
+      "note": "",
+      "plan_rub": 80000,
+      "actual_rub": 100000,
+      "delta_rub": 20000,
+      "delta_pct": "25.00",
+      "material": true,
+      "question": "Чем вызван перерасход по статье «Расходные материалы» и каким документом его можно подтвердить?"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "period": "2026-10",
+  "department": "OPS",
+  "mode": "summary",
+  "source": "data/budget.csv",
+  "training_data": true,
+  "total": {
+    "plan_rub": 300000,
+    "actual_rub": 340000,
+    "delta_rub": 40000,
+    "delta_pct": "13.33"
+  },
+  "items": [
+    {
+      "id": "B-01",
+      "category": "Логистика",
+      "owner": "Руководитель логистики",
+      "note": "По комментарию владельца привлекли дополнительный транспорт",
+      "plan_rub": 100000,
+      "actual_rub": 130000,
+      "delta_rub": 30000,
+      "delta_pct": "30.00",
+      "material": true
+    },
+    {
+      "id": "B-02",
+      "category": "Расходные материалы",
+      "owner": "Руководитель закупок",
+      "note": "",
+      "plan_rub": 80000,
+      "actual_rub": 100000,
+      "delta_rub": 20000,
+      "delta_pct": "25.00",
+      "material": true
+    },
+    {
+      "id": "B-03",
+      "category": "Аренда",
+      "owner": "Администратор офиса",
+      "note": "",
+      "plan_rub": 120000,
+      "actual_rub": 110000,
+      "delta_rub": -10000,
+      "delta_pct": "-8.33",
+      "material": false
+    }
+  ]
+}
